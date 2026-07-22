@@ -1,0 +1,16 @@
+<svg width="680" height="420" viewBox="0 0 680 420" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>Resume Analyser logo</title>
+<desc>A document icon representing a resume with a spark symbol representing AI analysis, in green and blue tones</desc>
+<rect x="240" y="60" width="200" height="260" rx="14" fill="#eef2ff" stroke="#2563eb" stroke-width="2"/>
+<rect x="260" y="100" width="120" height="10" rx="5" fill="#93c5fd"/>
+<rect x="260" y="126" width="160" height="10" rx="5" fill="#bfdbfe"/>
+<rect x="260" y="152" width="160" height="10" rx="5" fill="#bfdbfe"/>
+<rect x="260" y="178" width="100" height="10" rx="5" fill="#bfdbfe"/>
+<rect x="260" y="214" width="160" height="8" rx="4" fill="#dbeafe"/>
+<rect x="260" y="234" width="160" height="8" rx="4" fill="#dbeafe"/>
+<rect x="260" y="254" width="120" height="8" rx="4" fill="#dbeafe"/>
+<circle cx="430" cy="90" r="40" fill="#22c55e"/>
+<path d="M430 68 L437 85 L454 90 L437 95 L430 112 L423 95 L406 90 L423 85 Z" fill="#ffffff"/>
+<text x="340" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="600" fill="#1e293b">Resume Analyser</text>
+<text x="340" y="388" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#64748b">AI-powered resume &amp; ATS insights</text>
+</svg>
