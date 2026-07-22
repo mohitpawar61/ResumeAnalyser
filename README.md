@@ -13,7 +13,7 @@
 ![License](https://img.shields.io/badge/License-Educational-blue)
 ![Status](https://img.shields.io/badge/Status-Active%20Development-yellow)
 
-*`[ Project Logo Placeholder ]`*
+*`[ docs/logo.svg ]`*
 
 *`[ Screenshot Placeholder — Postman request/response ]`*
 
