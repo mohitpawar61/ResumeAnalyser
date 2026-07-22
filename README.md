@@ -13,7 +13,7 @@
 ![License](https://img.shields.io/badge/License-Educational-blue)
 ![Status](https://img.shields.io/badge/Status-Active%20Development-yellow)
 
-*`[ docs/logo.svg ]`*
+<img src="https://raw.githubusercontent.com/mohitpawar61/ResumeAnalyser/master/docs/logo.svg" width="300" alt="Resume Analyser logo">
 
 *`[ Screenshot Placeholder — Postman request/response ]`*
 
